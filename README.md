@@ -11,8 +11,10 @@
 
 ### Tools & Technologies
 - Python  
-- Django / Django REST Framework  
-- SQLite / MySQL  
+- Django / Django REST Framework
+- FAst API
+- ML , DL , GEN-AI 
+- SQLite / PostGresSQL 
 - HTML, CSS, JavaScript  
 - Git & GitHub  
 ---
