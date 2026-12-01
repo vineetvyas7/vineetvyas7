@@ -1,77 +1,128 @@
-## Hi there, I'm Vineet Vyas
+# Hi 👋, I'm Vineet Vyas
 
-- Hi, I’m vineetvyas7
-- I’m interested in data analysis, business intelligence, and data visualization.
-- I’m currently working on technologies SQL, Python, Power BI, and machine learning techniques.
-- I’m looking to collaborate on data-driven projects, dashboards, and predictive analytics.
-- How to reach me vyasvineet7@gmail.com
-- Pronouns: He/Him
-- Fun fact: I love turning raw data into meaningful insights—it's like solving a puzzle! 🧩
+### AI/ML Enthusiast | Python Backend Developer | Computer Science Student
 
+Building AI-powered applications using Python, Machine Learning, Generative AI, NLP, and Backend Development.
 
-### Tools & Technologies
-- Python  
-- Django / Django REST Framework
-- FAst API
-- ML , DL , GEN-AI 
-- SQLite / PostGresSQL 
-- HTML, CSS, JavaScript  
-- Git & GitHub  
 ---
-## Connect with me:
 
-<p align="left">
-   <a href="https://www.linkedin.com/in/vineet-vyas-564687367 utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" width="40" height="40" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-</p>
+## 👨‍💻 About Me
 
+🎓 B.Tech Computer Science student at Sangam University, Bhilwara.
 
-## Tools and Technologies:
-<p align="left">
-  <!-- Microsoft Power BI -->
-  <a href="https://powerbi.microsoft.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" width="40" height="40" alt="Power BI"/>
-  </a>
-  &nbsp;
-  <!-- Python -->
-  <a href="https://www.python.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
-  </a>
-  &nbsp;
-  <!-- SQL -->
-  <a href="https://www.iso.org/standard/63555.html" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="SQL"/>
-  </a>
-  &nbsp;
-  <!-- C -->
-  <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" height="40" alt="C"/>
-  </a>
-  &nbsp;
-  <!-- C++ -->
-  <a href="https://isocpp.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++"/>
-  </a>
-  &nbsp;
-  <!-- HTML -->
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML"/>
-  </a>
-  &nbsp;
-  <!-- CSS -->
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS"/>
-  </a>
-  &nbsp;
-  <!-- ChatGPT -->
-  <a href="https://openai.com/blog/chatgpt" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" width="40" height="40" alt="ChatGPT"/>
-  </a>
-  &nbsp;
-  <!-- Microsoft Excel -->
-  <a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/excel/excel-original.svg" width="40" height="40" alt="Microsoft Excel"/>
-  </a>
-</p>
+🤖 Passionate about Artificial Intelligence, Machine Learning, Generative AI, and Backend Development.
+
+💻 Experienced in developing AI-powered applications using Python, FastAPI, Django, NLP, and Machine Learning.
+
+🧠 Interested in building intelligent solutions using LLMs, data analysis, recommendation systems, and AI-driven automation.
+
+📚 Currently strengthening my skills in AI/ML Engineering, Python Backend Development, SQL, and problem-solving.
+
+🚀 Focused on building practical projects and turning ideas into real-world applications.
+
+🤝 Open to Internship and Entry-Level opportunities in AI/ML Engineering, Python Development, and Software Development.
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+- Python
+- C++
+- SQL
+- JavaScript
+- HTML
+- CSS
+
+### 🤖 AI, Machine Learning & Data Science
+- Generative AI
+- Machine Learning
+- Deep Learning
+- Natural Language Processing (NLP)
+- Scikit-learn
+- Pandas
+- NumPy
+- Matplotlib
+- Transformers
+- TF-IDF
+- Feature Engineering
+- Model Evaluation
+
+### ⚙️ Backend Development
+- FastAPI
+- Django
+- REST APIs
+
+### 🗄️ Database
+- PostgreSQL
+
+### 🧰 Tools & Technologies
+- Git
+- GitHub
+- Postman
+- VS Code
+
+---
+
+## 🚀 Projects
+
+### 🔹 AI QA Engineer Platform
+**Python | FastAPI | PostgreSQL | Gemini API | REST APIs**
+
+- Built an AI-powered QA platform to analyze software projects for bugs, security issues, code quality, and testing insights.
+- Developed REST APIs using FastAPI and PostgreSQL for project, workflow, and user management.
+- Integrated Gemini AI for code analysis, test-case generation, bug detection, and AI-assisted fixes.
+- Generated downloadable PDF reports containing code quality, bug analysis, and project assessment results.
+- Implemented a modular agent-based workflow for automated project analysis and reporting.
+
+### 🔹 Movie Recommendation System
+**Python | FastAPI | NLP | TF-IDF | Scikit-learn**
+
+- Developed a content-based movie recommendation system using Natural Language Processing.
+- Used TF-IDF to transform movie text features into numerical vectors.
+- Implemented cosine similarity to identify and recommend similar movies.
+- Built FastAPI endpoints to serve movie recommendations through REST APIs.
+- Applied text preprocessing and similarity-based matching techniques.
+
+### 🔹 AI MCQ Generator
+**Python | Django | NLP | Machine Learning**
+
+- Developed a Django web application that generates multiple-choice questions from uploaded PDF study materials.
+- Implemented PDF text extraction, NLP sentence processing, and TF-IDF-based sentence ranking.
+- Added user authentication, quiz evaluation, score tracking, and quiz history management.
+- Built an interactive web interface for quiz generation and assessment.
+
+---
+
+## 💼 Internship Experience
+
+### Generative AI Intern — Regex Software Services, Jaipur
+**June 2026 – July 2026**
+
+- Completed hands-on training and internship in Generative AI and AI-powered application development.
+- Developed end-to-end Machine Learning workflows using Python, SQL, and data analysis techniques.
+- Worked with Python libraries and AI tools for data preprocessing, model development, and evaluation.
+- Applied analytical and problem-solving skills to real-world AI and Machine Learning projects.
+- Strengthened knowledge of Generative AI, Machine Learning, Python, SQL, and software development practices.
+
+---
+
+## 🎓 Education
+
+**B.Tech — Computer Science Engineering**  
+Sangam University, Bhilwara  
+2023 – 2027 | CGPA: 7.44/10
+
+---
+
+## 🌐 Connect With Me
+
+📧 **Email:** vyasvineet7@gmail.com
+
+💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/vineet-vyas-564687367)
+
+🐙 **GitHub:** [Explore my repositories](https://github.com/vineetvyas7)
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
