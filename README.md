@@ -119,9 +119,9 @@ Sangam University, Bhilwara
 
 📧 **Email:** vyasvineet7@gmail.com
 
-💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/vineet-vyas-564687367)
+💼 **LinkedIn:** (https://linkedin.com/in/vineet-vyas-564687367)
 
-🐙 **GitHub:** [Explore my repositories](https://github.com/vineetvyas7)
+🐙 **GitHub:** (https://github.com/vineetvyas7)
 
 ---
 
